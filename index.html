@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haryung Lee</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: white;
+      color: black;
+      font-family: Courier;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .background-image {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+
+      width:640px;
+      height: 360px;
+
+      background-image: url("images/bg2.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+      z-index: -1;
+    }
+
+    .menu {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .menu a {
+      color: black;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: normal;
+      transition: opacity 0.2s ease;
+    }
+
+    .menu a:hover {
+      color: blue;
+    }
+
+    .text{
+      font-family: Courier;
+      width: 640px; 
+      margin-top: 32px;
+      margin-bottom: 32px;
+     text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+	<div class="background-image"></div>
+  <nav class="menu">
+  	<div class="text">Haryung Lee <br>2026</div>
+    <a href="random-recent.html">ylmethyl</a>
+    <a href="woman.html">Woman Waiting for Deal</a>
+    <a href="dog.html">Dog</a>
+    <a href="mymobil.html">My Unsettling Styrofoam Mobiles</a>
+    <a href="self-sufficient.html">Self-Sufficient</a>
+    <a href="kajillionaire.html">Kajillionaire</a>
+    <a href="frame.html">frame</a>
+    <div  class="text">
+    	<a href="https://ymmum.bandcamp.com">Mummy</a>
+    </div> 
+  </nav>
+
+</body>
+</html>
